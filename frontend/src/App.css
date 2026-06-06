@@ -1,0 +1,149 @@
+/* ==========================================================================
+   CONFIGURAÇÕES GERAIS E RESET
+   ========================================================================== */
+body {
+  margin: 0;
+  background-color: #f8fafc; /* Um tom cinza/azul claro mais moderno e limpo */
+  font-family: "Roboto", sans-serif;
+  color: #1e293b; /* Cor de texto padrão suave, evitando o preto puro */
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+.app-container {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 24px;
+  box-sizing: border-box;
+}
+
+/* ==========================================================================
+   DASHBOARD CARDS
+   ========================================================================== */
+.dashboard-card {
+  border-radius: 16px !important;
+  border: 1px solid #e2e8f0 !important;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05) !important;
+  background: #ffffff;
+  transition: transform 0.2s ease, box-shadow 0.2s ease !important;
+}
+
+.dashboard-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05), 0 4px 6px -2px rgba(0, 0, 0, 0.05) !important;
+}
+
+.dashboard-icon {
+  font-size: 40px !important;
+  margin-bottom: 8px;
+}
+
+/* ==========================================================================
+   FORMULÁRIOS
+   ========================================================================== */
+.form-card {
+  padding: 24px;
+  border-radius: 16px !important;
+  border: 1px solid #e2e8f0 !important;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05) !important;
+  background: #ffffff;
+}
+
+.btn-salvar {
+  margin-top: 24px !important;
+  border-radius: 10px !important;
+  height: 48px;
+  font-weight: 600 !important;
+  text-transform: none !important;
+  letter-spacing: 0.3px;
+  transition: background-color 0.2s ease, transform 0.1s ease !important;
+}
+
+.btn-salvar:active {
+  transform: scale(0.98);
+}
+
+/* ==========================================================================
+   TELA E BUSCA
+   ========================================================================== */
+.campo-busca {
+  margin-top: 16px !important;
+  margin-bottom: 16px !important;
+}
+
+/* Garante bordas arredondadas modernas para os inputs do MUI */
+.MuiOutlinedInput-root {
+  border-radius: 10px !important;
+}
+
+/* ==========================================================================
+   MATERIAL UI DATA GRID (TABELAS)
+   ========================================================================== */
+.MuiDataGrid-root {
+  border-radius: 16px !important;
+  border: 1px solid #e2e8f0 !important;
+  background: #ffffff;
+  overflow: hidden; /* Evita que o header ou linhas vazem o raio da borda */
+}
+
+/* Estilização do cabeçalho da tabela */
+.MuiDataGrid-columnHeaders {
+  background-color: #f1f5f9 !important; /* Fundo cinza claro moderno, padrão de dashboards premium */
+  border-bottom: 1px solid #e2e8f0 !important;
+}
+
+.MuiDataGrid-columnHeaderTitle {
+  font-weight: 600 !important;
+  color: #475569 !important;
+  font-size: 14px;
+}
+
+/* Linhas e Células */
+.MuiDataGrid-row {
+  transition: background-color 0.15s ease;
+}
+
+.MuiDataGrid-row:hover {
+  background-color: #f8fafc !important; /* Feedback discreto e limpo no hover */
+}
+
+.MuiDataGrid-cell {
+  border-bottom: 1px solid #f1f5f9 !important;
+  font-size: 14px;
+}
+
+/* ==========================================================================
+   BOTÕES DE AÇÃO E TÍTULOS
+   ========================================================================== */
+.btn-editar {
+  color: #4a90e2 !important; /* Azul infantil suave e elegante */
+  transition: transform 0.15s ease !important;
+}
+
+.btn-editar:hover {
+  transform: scale(1.1);
+}
+
+.btn-excluir {
+  color: #ef4444 !important; /* Vermelho suave */
+  transition: transform 0.15s ease !important;
+}
+
+.btn-excluir:hover {
+  transform: scale(1.1);
+}
+
+.titulo-principal {
+  font-weight: 800 !important;
+  color: #0f172a;
+}
+
+.subtitulo {
+  color: #64748b;
+  font-size: 14px;
+}

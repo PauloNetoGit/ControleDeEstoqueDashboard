@@ -1,0 +1,30 @@
+# Dependências do Back
+node_modules/
+
+# Compilação (Se usar TypeScript / NestJS)
+dist/
+artifacts/
+
+# Variáveis de ambiente (Senhas do Banco, Chaves JWT)
+.env
+.env.dev
+.env.production
+config/local.json
+
+# Arquivos de Banco de Dados Local (SQLite / Docker)
+*.db
+*.sqlite
+*.sqlite3
+pgdata/
+.docker/
+
+# Logs do Servidor
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+
+# Editores e Sistema
+.vscode/
+.idea/
+.DS_Store

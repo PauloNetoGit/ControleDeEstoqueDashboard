@@ -1,0 +1,18 @@
+services:
+  # O container da sua aplicação Node/Nest
+  app:
+    build: .
+    ports:
+      - "3001:3001" # Ajuste para a porta do seu app
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    depends_on:
+      - redis
+    environment:
+      - REDIS_URL=redis://redis:6379
+
+  # O container do Redis (exatamente como na image_d69a26.png)
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"

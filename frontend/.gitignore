@@ -1,0 +1,28 @@
+# Dependências do Front
+node_modules/
+.pnp/
+.pnp.js
+
+# Produção / Builds
+dist/
+build/
+.next/
+out/
+
+# Variáveis de ambiente locais (Chaves de API)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Editores e Sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
